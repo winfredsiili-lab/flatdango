@@ -6,7 +6,7 @@ const videos = [
     {
         id: 1,
         name: "How to make your own Flatburger tutorial",
-        comments: []
+        comments: []//empty array that will receive users comments.
     },
     {
         id: 2,
@@ -24,8 +24,8 @@ function selectVideo(addComment){
     const videoValue = prompt("Please select a video that you would like to leave a comment for:\n\n- Enter '1' to select the 'How to make your own Flatburger tutorial video' video\n- Enter '2' to select the 'Flatironland commercial' video\n- Enter '3' to select the 'Flatapets cutest animals' video");
 
     const video = videos.find(v => {
-        return v.id === Number(videoValue);
-    });
+        return v.id === Number(videoValue); //Number(videoValue) transforms the videoValue which is a string into a number
+    }); 
 
     if(video === undefined){
         console.log("Error: Invalid video!");
